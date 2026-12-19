@@ -51,6 +51,11 @@
   .more a{color:var(--lime);text-decoration:none;font-size:14.5px;font-weight:700}
   .more a:hover{text-decoration:underline}
   footer{margin-top:34px;text-align:center;color:#5f7185;font-size:13px;border-top:1px solid var(--line);padding-top:20px}
+  .plain{margin:10px 0 0;padding-inline-start:20px;color:var(--dim);font-size:14.5px}
+  .plain li{margin-bottom:7px}
+  .shots{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;justify-content:center}
+  .shots img{width:100%;max-width:190px;display:block;border-radius:16px;border:1px solid var(--line)}
+  @media(max-width:520px){.shots{display:grid;grid-template-columns:1fr;gap:12px}.shots img{max-width:100%}}
 </style>
 </head>
 <body>
@@ -64,14 +69,30 @@
   <main class="card">
     <img class="icon" src="../icons/dawai.png" alt="أيقونة دوائي">
     <h1>دوائي</h1>
-    <div class="ver">الإصدار 2.1 · ملف APK</div>
-    <p class="desc">تطبيق يفتكرك بمواعيد الدوا، وينبهك في وقته — وكل حاجة على موبايلك من غير حساب.</p>
-    <ul class="feats"><li>تنبيهات في الخلفية</li><li>فكرني بعد شوية</li><li>سجل أدوية اليوم</li></ul>
+    <div class="ver">الإصدار 2.2 · ملف APK</div>
+    <p class="desc">تطبيق يفتكرك بمواعيد الدوا، وينبهك في وقته — وكل حاجة على موبايلك من غير حساب. دلوقتي بمواعيد متعددة لكل دوا، وأيام محددة، وتكرار كل كام يوم.</p>
+    <ul class="feats"><li>تنبيهات في الخلفية</li><li>فكرني بعد شوية</li><li>سجل أدوية اليوم</li><li>أكتر من ميعاد في اليوم</li><li>أيام محددة أو كل كام يوم</li></ul>
     <a class="btn" href="../apk/dawai.apk" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
       نزّل التطبيق
     </a>
   </main>
+
+  <section class="note">
+    <h2>جديد في 2.2</h2>
+    <ul class="plain">
+      <li>اسم الدوا بيتكتب كامل بمسافاته، والكيبورد ما بيقفلش في نص الكتابة.</li>
+      <li>أكتر من ميعاد في نفس اليوم لنفس الدوا، زي ٤ مواعيد أو أكتر.</li>
+      <li>تختار أيام محددة في الأسبوع، أو تكرار كل يومين أو ٣ أيام من تاريخ بداية تختاره.</li>
+      <li>التنبيه بيحسب أقرب يوم مطابق بنفسه، فبيرن حتى لو التطبيق مقفول.</li>
+    </ul>
+  </section>
+
+  <section class="shots">
+    <img src="../shots/dawai-2.2-add.png" alt="إضافة دوا بمواعيد متعددة">
+    <img src="../shots/dawai-2.2-days.png" alt="اختيار أيام الأسبوع">
+    <img src="../shots/dawai-2.2-list.png" alt="قائمة الأدوية بالتكرار">
+  </section>
 
   <section class="note">
     <h2>قبل ما تنزّل — اقرا دي</h2>
@@ -81,7 +102,6 @@
       <li>افتح الملف من «التنزيلات» (أو من الإشعار اللي هيظهر فوق).</li>
       <li>لو الموبايل سأل «السماح بالتثبيت من مصدر غير معروف»، وافق على السماح للمتصفح أو مدير الملفات، وبعدها دوس «تثبيت».</li>
       <li>لو جوجل بلاي بروتكت ظهر بتحذير، اختار «تثبيت على أي حال».</li>
-      <li>لو نزّلت نسخة أقدم من 2.1، شيلها الأول قبل التثبيت — النسخة دي موقّعة بمفتاح جديد، فالتحديث فوق القديمة مش هينفع.</li>
     </ol>
   </section>
 
