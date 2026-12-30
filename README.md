@@ -3,5 +3,5 @@
 صفحة تحميل عامة (GitHub Pages) لتطبيقات أندرويد من ياسر المهندس.
 
 - الصفحة: https://yassoali.github.io/apps/
-- الملفات في `apk/`: `dawai.apk` (دوائي v1.5)، `million-quiz.apk` (تحدي المليون v2.0)، `ym-studio.apk` (YM Studio v0.21)
+- الملفات في `apk/`: `dawai.apk` (دوائي v2.2)، `million-quiz.apk` (تحدي المليون v2.0)، `ym-studio.apk` (YM Studio v0.21)
 - الكود المصدري في ريبو خاص منفصل. الريبو ده فيه الـ APK الجاهز للتثبيت بس.
