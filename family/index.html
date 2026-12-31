@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b2a1f">
+<title>تحدي العيلة — لعبة رمضان على موبايل واحد | ياسر المهندس</title>
+<meta name="description" content="تحدي العيلة: لعبة رمضان على موبايل واحد. من ٢ لـ ٨ لاعبين، ٦ فئات، ٣٠ ثانية للسؤال، وبطاقة نتيجة تبعتها لجروب العيلة على واتساب.">
+<meta property="og:title" content="تحدي العيلة — لعبة رمضان على موبايل واحد">
+<meta property="og:description" content="من ٢ لـ ٨ لاعبين، ٦ فئات، ٣٠ ثانية للسؤال، وبطاقة نتيجة للجروب.">
+<meta property="og:image" content="poster.jpg">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#06170f;--card:#0d2b20;--card2:#0a2118;--line:rgba(232,185,74,.22);
+--gold:#e8b94a;--gold2:#ffd98a;--cream:#f6e9c9;--dim:#a9c0b0}
+html,body{margin:0;padding:0}
+body{background:radial-gradient(900px 520px at 85% -8%,rgba(232,185,74,.10) 0%,transparent 60%),
+radial-gradient(760px 480px at 0% 100%,rgba(24,110,80,.35) 0%,transparent 55%),var(--bg);
+color:var(--cream);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic","Cairo",system-ui,-apple-system,sans-serif;
+line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:960px;margin:0 auto;padding:22px 16px 60px}
+header{display:flex;align-items:center;gap:11px;margin-bottom:26px}
+.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(160deg,var(--gold2),var(--gold));
+color:#0a1206;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px;flex:none}
+.brand b{display:block;font-size:16px;line-height:1.25}
+.brand span{display:block;font-size:12px;color:var(--dim)}
+.hero{text-align:center;margin-bottom:22px}
+.lantern{width:78px;height:auto;margin-bottom:6px}
+h1{font-size:clamp(30px,7vw,46px);margin:6px 0 10px;font-weight:900;color:var(--gold2);letter-spacing:-.5px}
+.sub{color:var(--cream);font-size:16.5px;max-width:600px;margin:0 auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 0;padding:0;list-style:none}
+.chips li{font-size:13px;color:#ffe6ac;background:rgba(232,185,74,.12);border:1px solid var(--line);
+border-radius:999px;padding:6px 14px;font-weight:700}
+.video{margin:22px 0 8px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#04120c;
+box-shadow:0 24px 60px rgba(0,0,0,.45)}
+video{display:block;width:100%;max-height:78vh;background:#04120c}
+.cta{display:flex;flex-direction:column;gap:12px;margin:20px 0 8px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;
+background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0a1206;font-weight:900;font-size:17px;
+padding:17px 20px;border-radius:16px;box-shadow:0 16px 36px rgba(232,185,74,.22)}
+.btn svg{width:20px;height:20px}
+.meta{text-align:center;color:var(--dim);font-size:13px;margin:2px 0 0}
+h2{font-size:20px;margin:34px 0 12px;font-weight:800;color:var(--gold2)}
+.steps{display:grid;gap:12px;grid-template-columns:1fr;margin:0;padding:0;list-style:none;counter-reset:s}
+@media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);
+border-radius:18px;padding:16px 16px 14px;font-size:14.5px;color:var(--cream)}
+.steps li b{display:block;color:var(--gold2);font-size:15.5px;margin-bottom:4px}
+.feats{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.feats li{font-size:13px;color:#d6e6d9;background:rgba(255,255,255,.05);border:1px solid var(--line);
+border-radius:999px;padding:6px 13px}
+.note{margin-top:30px;border:1px solid var(--line);background:var(--card2);border-radius:18px;padding:18px 18px 20px}
+.note h3{margin:0 0 8px;font-size:16.5px;color:var(--gold2)}
+.note ol{margin:10px 0 0;padding-inline-start:20px;color:var(--dim);font-size:14.5px}
+.note li{margin-bottom:6px}
+footer{margin-top:44px;text-align:center;color:#6f8a7c;font-size:13px;border-top:1px solid var(--line);padding-top:20px}
+footer a{color:var(--gold);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">YE</div>
+    <div class="brand"><b>ياسر المهندس</b><span>تطبيقات أندرويد</span></div>
+  </header>
+
+  <section class="hero">
+    <svg class="lantern" viewBox="0 0 120 180" fill="none" aria-hidden="true">
+      <path d="M60 4v14" stroke="#e8b94a" stroke-width="4" stroke-linecap="round"/>
+      <path d="M42 18h36" stroke="#e8b94a" stroke-width="5" stroke-linecap="round"/>
+      <path d="M34 34h52l-6 8H40z" fill="#e8b94a"/>
+      <path d="M38 42h44c10 0 16 10 16 22v56c0 12-6 22-16 22H38c-10 0-16-10-16-22V64c0-12 6-22 16-22z" fill="#0f4433" stroke="#e8b94a" stroke-width="4"/>
+      <path d="M60 54c14 0 22 12 22 28v34c0 16-8 28-22 28s-22-12-22-28V82c0-16 8-28 22-28z" fill="#f6d98a" opacity=".92"/>
+      <path d="M60 62c9 0 15 9 15 21v30c0 12-6 21-15 21s-15-9-15-21V83c0-12 6-21 15-21z" fill="#ffcf6b"/>
+      <path d="M46 158h28l-4 12H50z" fill="#e8b94a"/>
+    </svg>
+    <h1>تحدي العيلة</h1>
+    <p class="sub">لعبة رمضان اللي بتجمع العيلة كلها على موبايل واحد. الموبايل بيلف على السفرة، وكل واحد بيجاوب في دوره.</p>
+    <ul class="chips">
+      <li>٢ – ٨ لاعبين</li>
+      <li>٣٠ ثانية للسؤال</li>
+      <li>٦ فئات</li>
+      <li>٩٨ سؤال بالمصري</li>
+    </ul>
+  </section>
+
+  <div class="video">
+    <video controls playsinline preload="metadata" poster="poster.jpg">
+      <source src="family-challenge-promo-final.mp4" type="video/mp4">
+      متصفحك مش بيعرض الفيديو.
+    </video>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="family-challenge.apk" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 21h14"/></svg>
+      نزّل التطبيق — مجاني
+    </a>
+    <p class="meta">الإصدار 1.0 · ملف APK · أندرويد ٥ وأحدث · من غير إنترنت ومن غير إعلانات</p>
+  </div>
+
+  <h2>إزاي الجولة بتمشي</h2>
+  <ol class="steps">
+    <li><b>١. اكتبوا الأسماء</b>من ٢ لـ ٨ لاعبين، وتختاروا الفئة (سيرة، فقه، أنبياء، أمثال، عادات رمضان، منوّع) وكام سؤال لكل واحد.</li>
+    <li><b>٢. الموبايل بيلف</b>قبل كل دور شاشة بتقول «الدور على فلان»، فالموبايل بيمشي من إيد لإيد ومحدش بيشوف السؤال قبل وقته.</li>
+    <li><b>٣. النتيجة للجروب</b>كل إجابة صح ١٠ نقط، وفي الآخر ترتيب العيلة وبطاقة نتيجة تبعتها لجروب واتساب.</li>
+  </ol>
+
+  <h2>اللي جوه اللعبة</h2>
+  <ul class="feats">
+    <li>٩٨ سؤال بالمصري</li>
+    <li>سيرة · فقه · أنبياء</li>
+    <li>أمثال · عادات رمضان · منوّع</li>
+    <li>٣٠ ثانية لكل سؤال</li>
+    <li>تفسير قصير بعد كل إجابة</li>
+    <li>بطاقة نتيجة للواتساب</li>
+    <li>أصوات في اللعبة</li>
+    <li>شغالة من غير إنترنت</li>
+  </ul>
+
+  <div class="note">
+    <h3>قبل ما تنزّل — اقرا دي</h3>
+    <p class="meta" style="text-align:right">التطبيق مش على جوجل بلاي، فبتنزّل الملف وتثبته بنفسك:</p>
+    <ol>
+      <li>دوس «نزّل التطبيق» واستنى الملف ينزل في موبايلك.</li>
+      <li>افتح الملف من «التنزيلات» (أو من الإشعار اللي هيظهر فوق).</li>
+      <li>لو الموبايل سأل «السماح بالتثبيت من مصدر غير معروف»، وافق للمتصفح أو مدير الملفات، وبعدها دوس «تثبيت».</li>
+      <li>لو Google Play Protect حذّرك، ما تكمّلش التثبيت. بلّغني باسم التطبيق وصورة التحذير.</li>
+    </ol>
+  </div>
+
+  <footer>
+    © 2026 ياسر المهندس — <a href="../">كل التطبيقات</a>
+  </footer>
+</div>
+</body>
+</html>
