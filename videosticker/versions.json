@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "https://yassoali.github.io/apps/videosticker/videosticker-1.4.apk",
-  "notes": "أصوات الاستيكرات بقت Opus (الصيغة اللي واتساب بيوصي بيها) + فحص الحزمة قبل ما تروح لواتساب."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://yassoali.github.io/apps/videosticker/videosticker-1.6.apk",
+  "notes": "زرار «ابعت الفيديو في واتساب» بيشارك المقطع نفسه (٥ ثواني بصوته) كرسالة فيديو، والحزمة بقت استيكراتك بس."
 }
